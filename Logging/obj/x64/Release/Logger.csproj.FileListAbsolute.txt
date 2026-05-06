@@ -1,0 +1,12 @@
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\bin\x64\Release\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\bin\x64\Release\Logging.pdb
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logger.csprojAssemblyReference.cache
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logger.csproj.CoreCompileInputs.cache
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\bin\x64\Release\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\bin\x64\Release\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logger.csproj.AssemblyReference.cache
+D:\Projects\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logger.csproj.CoreCompileInputs.cache
+D:\Projects\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Release\Logging.pdb

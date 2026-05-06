@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/TelegramService/v16/.suo
+/obj
+/bin
+/Logging/bin/x86
+/Logging/obj/x86/Debug
+/Logging/obj/x86/Release

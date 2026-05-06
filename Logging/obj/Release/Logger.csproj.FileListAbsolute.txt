@@ -1,0 +1,17 @@
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Windows Service Plan\bin\Release\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Windows Service Plan\bin\Release\Logging.pdb
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Release\Logger.csproj.CoreCompileInputs.cache
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Release\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Release\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Windows Service Plan\bin\Release\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Windows Service Plan\bin\Release\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Release\Logger.csproj.AssemblyReference.cache
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Release\Logger.csproj.CoreCompileInputs.cache
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Release\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Release\Logging.pdb
+E:\Projects\Tebnegar\BaleService\Windows Service Plan\bin\Release\Logging.dll
+E:\Projects\Tebnegar\BaleService\Windows Service Plan\bin\Release\Logging.pdb
+E:\Projects\Tebnegar\BaleService\Logging\obj\Release\Logger.csproj.CoreCompileInputs.cache
+E:\Projects\Tebnegar\BaleService\Logging\obj\Release\Logging.dll
+E:\Projects\Tebnegar\BaleService\Logging\obj\Release\Logging.pdb
+E:\Projects\Tebnegar\BaleService\Logging\obj\Release\Logger.csprojAssemblyReference.cache

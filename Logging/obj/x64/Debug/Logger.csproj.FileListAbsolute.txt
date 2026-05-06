@@ -1,0 +1,5 @@
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\bin\x64\Debug\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\bin\x64\Debug\Logging.pdb
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Debug\Logger.csproj.CoreCompileInputs.cache
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Debug\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\Tebnegar Psd Maker Service\Logging\obj\x64\Debug\Logging.pdb

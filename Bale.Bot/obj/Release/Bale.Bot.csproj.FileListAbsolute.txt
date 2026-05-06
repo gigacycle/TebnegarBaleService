@@ -1,0 +1,8 @@
+E:\Projects\Tebnegar\BaleService\Bale.Bot\bin\Release\Bale.Bot.dll
+E:\Projects\Tebnegar\BaleService\Bale.Bot\bin\Release\Bale.Bot.pdb
+E:\Projects\Tebnegar\BaleService\Bale.Bot\bin\Release\Newtonsoft.Json.dll
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Release\Bale.Bot.csproj.CoreCompileInputs.cache
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Release\Bale.Bot.csproj.CopyComplete
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Release\Bale.Bot.dll
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Release\Bale.Bot.pdb
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Release\Bale.Bot.csprojAssemblyReference.cache

@@ -1,0 +1,15 @@
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\bin\Debug\Bale.Bot.dll
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\bin\Debug\Bale.Bot.pdb
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\obj\Debug\Bale.Bot.csproj.AssemblyReference.cache
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\obj\Debug\Bale.Bot.csproj.CoreCompileInputs.cache
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\obj\Debug\Bale.Bot.csproj.Up2Date
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\obj\Debug\Bale.Bot.dll
+D:\Projects\Tebnegar\Workflow Project\BaleService\Bale.Bot\obj\Debug\Bale.Bot.pdb
+E:\Projects\Tebnegar\BaleService\Bale.Bot\bin\Debug\Bale.Bot.dll
+E:\Projects\Tebnegar\BaleService\Bale.Bot\bin\Debug\Bale.Bot.pdb
+E:\Projects\Tebnegar\BaleService\Bale.Bot\bin\Debug\Newtonsoft.Json.dll
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Debug\Bale.Bot.csproj.CoreCompileInputs.cache
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Debug\Bale.Bot.csproj.CopyComplete
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Debug\Bale.Bot.dll
+E:\Projects\Tebnegar\BaleService\Bale.Bot\obj\Debug\Bale.Bot.pdb

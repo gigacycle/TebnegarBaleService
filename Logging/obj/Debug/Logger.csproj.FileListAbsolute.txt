@@ -1,0 +1,23 @@
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\bin\Debug\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\bin\Debug\Logging.pdb
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Debug\Logger.csproj.CoreCompileInputs.cache
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Debug\Logging.dll
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Debug\Logging.pdb
+E:\Projects\Younes\Tebnegar\Workflow Project\FileExplorer\Logging\obj\Debug\Logger.csprojAssemblyReference.cache
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\bin\Debug\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\bin\Debug\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Debug\Logger.csproj.AssemblyReference.cache
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Debug\Logger.csproj.CoreCompileInputs.cache
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Debug\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\TelegramService\Logging\obj\Debug\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\BaleService\Logging\bin\Debug\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\BaleService\Logging\bin\Debug\Logging.pdb
+D:\Projects\Tebnegar\Workflow Project\BaleService\Logging\obj\Debug\Logger.csproj.AssemblyReference.cache
+D:\Projects\Tebnegar\Workflow Project\BaleService\Logging\obj\Debug\Logger.csproj.CoreCompileInputs.cache
+D:\Projects\Tebnegar\Workflow Project\BaleService\Logging\obj\Debug\Logging.dll
+D:\Projects\Tebnegar\Workflow Project\BaleService\Logging\obj\Debug\Logging.pdb
+E:\Projects\Tebnegar\BaleService\Logging\bin\Debug\Logging.dll
+E:\Projects\Tebnegar\BaleService\Logging\bin\Debug\Logging.pdb
+E:\Projects\Tebnegar\BaleService\Logging\obj\Debug\Logger.csproj.CoreCompileInputs.cache
+E:\Projects\Tebnegar\BaleService\Logging\obj\Debug\Logging.dll
+E:\Projects\Tebnegar\BaleService\Logging\obj\Debug\Logging.pdb

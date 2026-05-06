@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{78EB7680-7C17-46E7-9646-849133481C28}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Bale.Bot</RootNamespace>
+    <AssemblyName>Bale.Bot</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>BaleIcon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Animation.cs" />
+    <Compile Include="Audio.cs" />
+    <Compile Include="BaleClient.cs" />
+    <Compile Include="BaleChat.cs" />
+    <Compile Include="BaleMessage.cs" />
+    <Compile Include="BaleUpdate.cs" />
+    <Compile Include="BaleUpdateResponse.cs" />
+    <Compile Include="BanTimeUnixDateTimeConverter.cs" />
+    <Compile Include="CallbackGame.cs" />
+    <Compile Include="CallbackQuery.cs" />
+    <Compile Include="Chat.cs" />
+    <Compile Include="ChatInviteLink.cs" />
+    <Compile Include="ChatJoinRequest.cs" />
+    <Compile Include="ChatLocation.cs" />
+    <Compile Include="ChatMember.cs" />
+    <Compile Include="ChatMemberAdministrator.cs" />
+    <Compile Include="ChatMemberBanned.cs" />
+    <Compile Include="ChatMemberConverter.cs" />
+    <Compile Include="ChatMemberConverter1.cs" />
+    <Compile Include="ChatMemberLeft.cs" />
+    <Compile Include="ChatMemberMember.cs" />
+    <Compile Include="ChatMemberOwner.cs" />
+    <Compile Include="ChatMemberRestricted.cs" />
+    <Compile Include="ChatMemberStatus.cs" />
+    <Compile Include="ChatMemberUpdated.cs" />
+    <Compile Include="ChatPermissions.cs" />
+    <Compile Include="ChatPhoto.cs" />
+    <Compile Include="ChatType.cs" />
+    <Compile Include="ChatTypeConverter.cs" />
+    <Compile Include="ChosenInlineResult.cs" />
+    <Compile Include="Contact.cs" />
+    <Compile Include="Dice.cs" />
+    <Compile Include="Document.cs" />
+    <Compile Include="EncryptedCredentials.cs" />
+    <Compile Include="EncryptedPassportElement.cs" />
+    <Compile Include="EncryptedPassportElementType.cs" />
+    <Compile Include="EncryptedPassportElementTypeConverter.cs" />
+    <Compile Include="FileBase.cs" />
+    <Compile Include="FileType.cs" />
+    <Compile Include="FileTypeConverter.cs" />
+    <Compile Include="Game.cs" />
+    <Compile Include="IInputFile.cs" />
+    <Compile Include="IKeyboardButton.cs" />
+    <Compile Include="InlineKeyboardButton.cs" />
+    <Compile Include="InlineKeyboardMarkup.cs" />
+    <Compile Include="InlineQuery.cs" />
+    <Compile Include="InputBaleFile.cs" />
+    <Compile Include="InputFileConverter.cs" />
+    <Compile Include="InputFileStream.cs" />
+    <Compile Include="InputOnlineFile.cs" />
+    <Compile Include="Invoice.cs" />
+    <Compile Include="IReplyMarkup.cs" />
+    <Compile Include="Location.cs" />
+    <Compile Include="LoginUrl.cs" />
+    <Compile Include="MaskPosition.cs" />
+    <Compile Include="MaskPositionPoint.cs" />
+    <Compile Include="MaskPositionPointConverter.cs" />
+    <Compile Include="Message.cs" />
+    <Compile Include="MessageAutoDeleteTimerChanged.cs" />
+    <Compile Include="MessageEntity.cs" />
+    <Compile Include="MessageEntityType.cs" />
+    <Compile Include="MessageEntityTypeConverter.cs" />
+    <Compile Include="MessageType.cs" />
+    <Compile Include="MessageTypeConverter.cs" />
+    <Compile Include="NotNullIfNotNullAttribute.cs" />
+    <Compile Include="OrderInfo.cs" />
+    <Compile Include="PassportData.cs" />
+    <Compile Include="PassportFile.cs" />
+    <Compile Include="PhotoSize.cs" />
+    <Compile Include="Poll.cs" />
+    <Compile Include="PollAnswer.cs" />
+    <Compile Include="PollOption.cs" />
+    <Compile Include="PreCheckoutQuery.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ProximityAlertTriggered.cs" />
+    <Compile Include="ShippingAddress.cs" />
+    <Compile Include="ShippingQuery.cs" />
+    <Compile Include="Sticker.cs" />
+    <Compile Include="SuccessfulPayment.cs" />
+    <Compile Include="Update.cs" />
+    <Compile Include="UpdateType.cs" />
+    <Compile Include="UpdateTypeConverter.cs" />
+    <Compile Include="User.cs" />
+    <Compile Include="Venue.cs" />
+    <Compile Include="Video.cs" />
+    <Compile Include="VideoChatEnded.cs" />
+    <Compile Include="VideoChatParticipantsInvited.cs" />
+    <Compile Include="VideoChatScheduled.cs" />
+    <Compile Include="VideoChatStarted.cs" />
+    <Compile Include="VideoNote.cs" />
+    <Compile Include="Voice.cs" />
+    <Compile Include="WebAppData.cs" />
+    <Compile Include="WebAppInfo.cs" />
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BaleIcon.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
